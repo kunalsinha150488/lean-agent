@@ -2,37 +2,37 @@
   "pending": {
     "topics": [
       {
-        "title": "Ford $2 Billion Assembly Overhaul",
-        "industry": "Automotive",
-        "why": "Automakers lean into cost discipline and major factory overhauls to modernize assembly lines amid flat overall production.",
-        "evidence": "Assembly Magazine and MarketScale news reports"
+        "title": "Mars Bets $1.4 Billion on Manufacturing",
+        "industry": "Food Manufacturing",
+        "why": "Massive capital injection underscores the critical role of continuous improvement and operational scaling in modern high-volume food production.",
+        "evidence": "Two headlines in Food Business News and ESM Magazine"
       },
       {
-        "title": "Onshoring Pharma Manufacturing via CDMO Partnerships",
-        "industry": "Pharmaceuticals",
-        "why": "CDMOs and OEMs collaborate to onshore pharmaceutical manufacturing, building supply chain resilience through shared equipment infrastructure.",
-        "evidence": "PharmTech.com news report"
+        "title": "Martinrea Applies Auto Scale to Cruise Missiles",
+        "industry": "Automotive & Aerospace",
+        "why": "Cross-industry transfer of automotive manufacturing scale to accelerate missile defense production with Raytheon showcases Lean versatility.",
+        "evidence": "Automotive News headline on Martinrea Raytheon partnership"
       },
       {
-        "title": "AI Agents Linking Design to Operations",
-        "industry": "Manufacturing",
-        "why": "Manufacturers adopt AI agents and process mining software to connect design workflows directly to shop floors.",
-        "evidence": "Manufacturing Digital and Consulting.us reports"
+        "title": "Eppendorf Breaks Ground on New Site",
+        "industry": "Pharmaceutical & Biotech",
+        "why": "Expanding life science production capacity requires robust OpEx systems to maintain high quality, strict compliance, and yield standards.",
+        "evidence": "Double headlines in BioSpectrum Asia and Pharmabiz.com"
       },
       {
-        "title": "Intelligent Manufacturing for Solar Energy Storage",
-        "industry": "Power & Energy",
-        "why": "Energy firms unveil intelligent manufacturing bases and automation to accelerate solar-storage integration and operational readiness.",
-        "evidence": "Global Times and Energy Connects reports"
+        "title": "Long-Term O&M Agreement for 4.4GW Campus",
+        "industry": "Power & Utilities",
+        "why": "Securing operational excellence and structured maintenance frameworks is essential for sustaining massive baseload energy generation reliability.",
+        "evidence": "Business Wire headline on Kyuden and Homer City"
       },
       {
-        "title": "EV Production Lines Hitting Maximum Capacity",
-        "industry": "Automotive",
-        "why": "Surging EV demand forces major automakers to operate at maximum production capacity, testing throughput and operational efficiency.",
-        "evidence": "Team-BHP news report"
+        "title": "Rethinking Efficiency versus Resilience in Lean",
+        "industry": "Manufacturing Strategy",
+        "why": "Manufacturers are re-evaluating traditional lean paradigms to balance cost efficiency with supply chain resilience and strategic goal alignment.",
+        "evidence": "Assembly Magazine podcast and IndustryWeek Hoshin Kanri headlines"
       }
     ],
-    "sent_at": 1794162747.714489
+    "sent_at": 1794770880.4180984
   },
   "offset": 327305658
 }
