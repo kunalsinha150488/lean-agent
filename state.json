@@ -2,37 +2,37 @@
   "pending": {
     "topics": [
       {
-        "title": "Mars Bets $1.4 Billion on Manufacturing",
-        "industry": "Food Manufacturing",
-        "why": "Massive capital injection underscores the critical role of continuous improvement and operational scaling in modern high-volume food production.",
-        "evidence": "Two headlines in Food Business News and ESM Magazine"
+        "title": "Hitachi Energy and Celonis AI OpEx Collaboration",
+        "industry": "Power",
+        "why": "Demonstrates how energy leaders integrate AI process mining to accelerate operational excellence.",
+        "evidence": "2 repeated news headlines from Machine Maker and IT Voice Media"
       },
       {
-        "title": "Martinrea Applies Auto Scale to Cruise Missiles",
-        "industry": "Automotive & Aerospace",
-        "why": "Cross-industry transfer of automotive manufacturing scale to accelerate missile defense production with Raytheon showcases Lean versatility.",
-        "evidence": "Automotive News headline on Martinrea Raytheon partnership"
+        "title": "COLORFUL Uses Kaizen to Expand After-Sales Support",
+        "industry": "Manufacturing",
+        "why": "Shows how lean Kaizen practices strengthen post-sale support networks and operational growth.",
+        "evidence": "2 repeated news headlines from CRN Asia and ChannelTimes"
       },
       {
-        "title": "Eppendorf Breaks Ground on New Site",
-        "industry": "Pharmaceutical & Biotech",
-        "why": "Expanding life science production capacity requires robust OpEx systems to maintain high quality, strict compliance, and yield standards.",
-        "evidence": "Double headlines in BioSpectrum Asia and Pharmabiz.com"
+        "title": "Government Drive for Public Sector Kaizen Adoption",
+        "industry": "Public Sector",
+        "why": "Highlights national pushes to apply Kaizen methods to enhance public sector productivity.",
+        "evidence": "2 repeated headlines from Peoples Gazette and NAN"
       },
       {
-        "title": "Long-Term O&M Agreement for 4.4GW Campus",
-        "industry": "Power & Utilities",
-        "why": "Securing operational excellence and structured maintenance frameworks is essential for sustaining massive baseload energy generation reliability.",
-        "evidence": "Business Wire headline on Kyuden and Homer City"
+        "title": "Automotive Industry Production and Survival Challenges",
+        "industry": "Automotive",
+        "why": "Explores how top automakers face survival threats and struggle with modernizing critical production systems.",
+        "evidence": "Multiple headlines from InsideEVs and Assembly Magazine"
       },
       {
-        "title": "Rethinking Efficiency versus Resilience in Lean",
-        "industry": "Manufacturing Strategy",
-        "why": "Manufacturers are re-evaluating traditional lean paradigms to balance cost efficiency with supply chain resilience and strategic goal alignment.",
-        "evidence": "Assembly Magazine podcast and IndustryWeek Hoshin Kanri headlines"
+        "title": "AI Leaders Transforming Pharma Drug Development",
+        "industry": "Pharma",
+        "why": "Examines how process innovation and AI tools accelerate modern pharmaceutical product pipelines.",
+        "evidence": "News headline from AIM Media House"
       }
     ],
-    "sent_at": 1794770880.4180984
+    "sent_at": 1795379304.6334553
   },
   "offset": 327305658
 }
