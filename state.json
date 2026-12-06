@@ -2,37 +2,37 @@
   "pending": {
     "topics": [
       {
-        "title": "Tsuyo Appoints Vinayak Tiwari as Operations Head",
+        "title": "Ford Exits Cologne Amid European Supply Shifts",
         "industry": "Automotive",
-        "why": "Operational leadership changes in EV manufacturing highlight the growing demand for continuous improvement expertise in expanding automotive operations.",
-        "evidence": "Reported across ET Auto, Autocar Professional, and Manufacturing Today India."
+        "why": "Highlights plant closures, restructuring pressures, and major supply chain redesign challenges confronting European vehicle manufacturing.",
+        "evidence": "Reported by Automotive Logistics and Manufacturing Digital"
       },
       {
-        "title": "BYD Considers Acquiring Ineos French Facility",
-        "industry": "Automotive",
-        "why": "Repurposing existing automotive manufacturing footprint demonstrates strategic lean asset utilization and rapid global capacity expansion.",
-        "evidence": "Covered by Manufacturing Digital and ET Manufacturing."
-      },
-      {
-        "title": "Tetra Pak Factory Achieves WCM Diamond Status",
-        "industry": "Manufacturing",
-        "why": "Achieving World Class Manufacturing Diamond status marks elite operational excellence, with only five factories globally reaching this milestone.",
-        "evidence": "Reported by Dawn as 5th factory globally achieving Diamond status."
-      },
-      {
-        "title": "AI Process Analytical Tech Advances Biomanufacturing",
+        "title": "WuXi Biologics Expands Global Manufacturing Capacity",
         "industry": "Pharma",
-        "why": "Integrating intelligent PAT moves pharmaceutical manufacturing beyond basic digitization toward real-time quality assurance and waste reduction.",
-        "evidence": "Featured in European Pharmaceutical Review."
+        "why": "Acquisition boosts drug substance capacity by 20%, showing how biopharma scales operational footprint to meet surging market demand.",
+        "evidence": "Covered by TradingView and Contract Pharma"
       },
       {
-        "title": "Arabelle Solutions Drives Nuclear Manufacturing Excellence",
+        "title": "Duke Energy Seeks Brunswick Nuclear Extension",
         "industry": "Power",
-        "why": "High-precision nuclear equipment manufacturing requires rigorous operational excellence, quality control, and robust continuous improvement methodologies.",
-        "evidence": "Reported by Machine Maker covering Sanand facility."
+        "why": "Extending plant licenses by twenty years underscores long-term asset reliability, preventive maintenance, and operational excellence in nuclear power.",
+        "evidence": "Reported by TradingView and Morningstar"
+      },
+      {
+        "title": "CTB Appoints Operational Excellence Leadership",
+        "industry": "Manufacturing",
+        "why": "Demonstrates sustained corporate investment in continuous improvement leadership to streamline operations and enhance factory productivity.",
+        "evidence": "Reported by World Grain and timesuniononline.com"
+      },
+      {
+        "title": "Ninety-Five Percent of AI Pilots Fail",
+        "industry": "Manufacturing",
+        "why": "Exposes organizational and process deficiencies hindering AI adoption, emphasizing that successful digital transformation demands solid operational foundations.",
+        "evidence": "Reported by Consultancy.eu"
       }
     ],
-    "sent_at": 1795987663.0785396
+    "sent_at": 1796592549.2392619
   },
   "offset": 327305658
 }
