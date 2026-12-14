@@ -2,37 +2,37 @@
   "pending": {
     "topics": [
       {
-        "title": "Ford Exits Cologne Amid European Supply Shifts",
+        "title": "Toyota Warns of Survival Risks Amid Shifts",
         "industry": "Automotive",
-        "why": "Highlights plant closures, restructuring pressures, and major supply chain redesign challenges confronting European vehicle manufacturing.",
-        "evidence": "Reported by Automotive Logistics and Manufacturing Digital"
+        "why": "When the birthplace of TPS questions its survival, OpEx leaders must examine adaptability over pure efficiency.",
+        "evidence": "Reported by InsideEVs"
       },
       {
-        "title": "WuXi Biologics Expands Global Manufacturing Capacity",
-        "industry": "Pharma",
-        "why": "Acquisition boosts drug substance capacity by 20%, showing how biopharma scales operational footprint to meet surging market demand.",
-        "evidence": "Covered by TradingView and Contract Pharma"
+        "title": "Why 5S Programs Fail to Sustain",
+        "industry": "Manufacturing",
+        "why": "Sustaining 5S requires culture and discipline rather than one-off cleanups, hitting a core challenge for OpEx practitioners.",
+        "evidence": "Reported by IndustryWeek"
       },
       {
-        "title": "Duke Energy Seeks Brunswick Nuclear Extension",
+        "title": "NTPC Vindhyachal Wins Prestigious Excellence Award",
         "industry": "Power",
-        "why": "Extending plant licenses by twenty years underscores long-term asset reliability, preventive maintenance, and operational excellence in nuclear power.",
-        "evidence": "Reported by TradingView and Morningstar"
+        "why": "Recognizes benchmark operational excellence and business maturity in critical power generation infrastructure.",
+        "evidence": "Reported by The Times of India"
       },
       {
-        "title": "CTB Appoints Operational Excellence Leadership",
-        "industry": "Manufacturing",
-        "why": "Demonstrates sustained corporate investment in continuous improvement leadership to streamline operations and enhance factory productivity.",
-        "evidence": "Reported by World Grain and timesuniononline.com"
+        "title": "Pharma Reshoring and Supply Chain Security",
+        "industry": "Pharmaceuticals",
+        "why": "Highlights operational challenges in securing critical active ingredient supply chains beyond simple domestic reshoring.",
+        "evidence": "Reported by Manufacturing Digital"
       },
       {
-        "title": "Ninety-Five Percent of AI Pilots Fail",
-        "industry": "Manufacturing",
-        "why": "Exposes organizational and process deficiencies hindering AI adoption, emphasizing that successful digital transformation demands solid operational foundations.",
-        "evidence": "Reported by Consultancy.eu"
+        "title": "Hero MotoCorp Plant Hits 40M Units",
+        "industry": "Automotive",
+        "why": "Demonstrates mass production scalability, standardized work, and operational excellence at incredible cumulative manufacturing volumes.",
+        "evidence": "Reported by ET Manufacturing"
       }
     ],
-    "sent_at": 1796592549.2392619
+    "sent_at": 1797222786.655704
   },
   "offset": 327305658
 }
